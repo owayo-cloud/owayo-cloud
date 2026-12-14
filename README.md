@@ -27,7 +27,7 @@ password: ignition123
   
   💡 Open to collaborations and new opportunities</br>
   
-  😉 Check out my portfolio website <a href="http://owayopaul.vercel.app/" target="_blank" class="link">here</a>.</br>
+  😉 Check out my portfolio website <a href="https://sagehub.co.ke/pricing" target="_blank" class="link">here</a>.</br>
   
   <hr/>
 
